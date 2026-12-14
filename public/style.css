@@ -1,0 +1,55 @@
+
+body {
+  background-color: #f9fafc;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Bannière d’accueil */
+.hero-banner {
+  height: 85vh;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)),
+              url('/change_%20LIVRE/public/images/books-bg.jpg') center/cover no-repeat;
+}
+
+/* Section citation */
+.quote-section {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+/* Cartes */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Boutons */
+.btn-warning {
+  background-color: #facc15;
+  border: none;
+  color: #000;
+}
+.btn-warning:hover {
+  background-color: #eab308;
+  color: #fff;
+}
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #0d6efd;
+}
+
+/* Footer */
+footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ffffff;
+}
+.navbar .nav-link:hover {
+  color: #0d6efd !important;
+}
